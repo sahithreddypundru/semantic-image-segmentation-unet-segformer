@@ -90,8 +90,3 @@ The final U-Net model was also tested on 10 AI-generated images. This provided a
 ## 11. Limitations
 
 The dataset has a significant class imbalance, with Background occupying most pixels and Clock appearing very rarely. The U-Net struggled to segment some minority classes. SegFormer performed better, although its pre-trained ADE20K weights and class mapping mean that the comparison is not a controlled architecture-only experiment.
-
-## 12. Author
-
-MSc Data Science  
-University of Hertfordshire
